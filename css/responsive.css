@@ -1,0 +1,424 @@
+/* Base: small phones from 320px. */
+@media (max-width: 29.99rem) {
+  :root { --container-gutter: 0.85rem; --card-min-width: 7.35rem; }
+  .site-header__inner { min-block-size: 4rem; padding: 0.42rem; }
+  .brand__mark { inline-size: 2.45rem; }
+  .brand__copy { display: none; }
+  .site-header__actions { gap: 0.3rem; }
+  .icon-button { inline-size: 2.45rem; }
+  .hero { min-block-size: 43rem; }
+  .hero__content { padding-block-start: calc(var(--header-height) + var(--safe-top) + 3rem); }
+  .hero h1 { font-size: clamp(2.65rem, 16vw, 3.4rem); }
+  .hero__actions .button { flex: 1 1 100%; }
+  .hero__stats div { min-inline-size: 5.7rem; padding-inline: 0.65rem; }
+  .hero__stats dd { max-inline-size: 6rem; line-height: 1.45; }
+  .section-heading { align-items: start; }
+  .section-heading h2 { font-size: 1.78rem; line-height: 1.42; }
+  .section-heading p { max-inline-size: 15rem; }
+  .section-link { padding: 0.52rem 0.65rem; white-space: nowrap; }
+  .anime-grid { gap: 0.7rem; }
+  .anime-card__body { padding: 0.7rem 0.6rem; }
+  .anime-card__meta { gap: 0.26rem; font-size: 0.64rem; }
+  .anime-card__footer { font-size: 0.64rem; }
+  .anime-card__badges { inset: 0.45rem; }
+  .anime-card__badges span { font-size: 0.5rem; }
+  .genre-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .community-banner { inline-size: calc(100% - 1.7rem); padding-inline: 1rem; }
+  .mobile-bottom-nav { inset-inline: max(0.4rem, var(--safe-right)) max(0.4rem, var(--safe-left)); }
+  .overlay__header { padding-inline: 1rem; }
+  .search-form kbd { display: none; }
+}
+
+/* Phones and large phones. */
+@media (min-width: 30rem) {
+  :root { --card-min-width: 8.6rem; }
+  .brand__copy { display: flex; }
+}
+
+@media (min-width: 40rem) {
+  :root { --container-gutter: clamp(1.5rem, 4vw, 2.5rem); --card-min-width: 9.5rem; }
+  .site-header { padding-inline: max(1rem, var(--safe-right)) max(1rem, var(--safe-left)); }
+  .hero__content { padding-block-end: 8rem; }
+  .hero__description { max-inline-size: 32rem; }
+  .genre-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .menu-layout { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .menu-group:first-child { grid-column: 1 / -1; }
+}
+
+/* Tablets and iPad. */
+@media (min-width: 48rem) {
+  :root { --card-min-width: 10rem; }
+  .site-header__inner { padding-inline: 0.75rem 1.1rem; }
+  .telegram-button { display: flex; }
+  .hero__content { padding-block-start: calc(var(--header-height) + var(--safe-top) + 6rem); }
+  .hero__description { max-inline-size: 38rem; }
+  .community-banner { flex-direction: row; }
+  .site-footer__inner { grid-template-columns: 1.2fr 1fr auto; }
+  .menu-links--major { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .search-results { --card-min-width: 10.5rem; }
+}
+
+/* Laptops: richer composition, mobile navigation remains until full nav fits. */
+@media (min-width: 64rem) {
+  :root { --card-min-width: 10.8rem; }
+  .page-container { max-inline-size: var(--container-default); }
+  .site-navigation { display: flex; }
+  .search-toggle { display: none; }
+  .mobile-bottom-nav { display: none; }
+  body { padding-block-end: 0; }
+  .hero__content { padding-inline-end: min(48vw, 45rem); }
+  .hero__overlay { background:
+    linear-gradient(90deg, rgb(5 5 7 / 2%) 0%, rgb(5 5 7 / 12%) 52%, rgb(5 5 7 / 88%) 100%),
+    linear-gradient(180deg, rgb(5 5 7 / 20%) 0%, transparent 25%, rgb(5 5 7 / 10%) 58%, #050507 100%),
+    radial-gradient(ellipse at center, transparent 30%, rgb(0 0 0 / 42%) 100%); }
+  .menu-layout { grid-template-columns: 2fr 1fr; }
+  .menu-group:first-child { grid-column: 1 / -1; }
+  .genre-grid { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+}
+
+/* Full desktop navigation spacing. */
+@media (min-width: 74rem) {
+  .site-header__inner { padding-inline: 0.7rem; }
+}
+
+@media (min-width: 80rem) {
+  :root { --container-gutter: clamp(2rem, 3.5vw, 4.5rem); --card-min-width: 11.25rem; }
+  .site-header { padding-block-start: max(1rem, var(--safe-top)); padding-inline: max(1.4rem, var(--safe-right)) max(1.4rem, var(--safe-left)); }
+  .site-navigation a, .nav-text-button { padding-inline: 0.72rem; }
+  .hero__content { padding-inline-end: min(50vw, 50rem); }
+  .menu-layout { grid-template-columns: 2fr 1fr 1.2fr; }
+  .menu-group:first-child { grid-column: 1 / -1; }
+}
+
+/* Large desktops. */
+@media (min-width: 96rem) {
+  :root { --container-default: var(--container-wide); --card-min-width: 12.5rem; }
+  .site-header__inner { max-inline-size: var(--container-ultrawide); }
+  .site-navigation { gap: 0.22rem; }
+  .site-navigation a, .nav-text-button { font-size: 0.78rem; }
+  .hero__content { padding-inline-end: min(52vw, 58rem); }
+  .anime-grid { gap: 1.55rem; }
+}
+
+/* Ultra-wide and Full HD TV. */
+@media (min-width: 120rem) {
+  :root { --container-default: var(--container-ultrawide); --container-gutter: 4.5rem; --card-min-width: 13.5rem; --header-height: 5.25rem; }
+  body { font-size: 1.12rem; }
+  .site-header__inner { min-block-size: var(--header-height); }
+  .hero { min-block-size: max(54rem, 100svh); }
+  .hero__content { padding-inline-end: min(54vw, 70rem); }
+  .button { min-block-size: 3.65rem; }
+  .anime-card__link:focus-visible, .genre-card:focus-visible, .menu-card:focus-visible { box-shadow: 0 0 0 4px #050507, 0 0 0 8px var(--color-accent-hot), var(--shadow-purple-strong); }
+}
+
+/* 2K displays. */
+@media (min-width: 160rem) {
+  :root { --container-ultrawide: 138rem; --container-default: var(--container-ultrawide); --container-gutter: 6rem; --card-min-width: 15rem; }
+  .hero h1 { font-size: 9.5rem; }
+  .hero__description { max-inline-size: 48rem; }
+  .genre-card { min-block-size: 10rem; }
+}
+
+/* 4K TVs: scale controls and rhythm, not the entire desktop UI. */
+@media (min-width: 240rem) {
+  :root { --container-ultrawide: 188rem; --container-default: var(--container-ultrawide); --container-gutter: 9rem; --card-min-width: 19rem; --header-height: 7rem; }
+  body { font-size: 1.45rem; }
+  .site-header__inner { border-radius: 1.7rem; }
+  .brand__mark { inline-size: 4.2rem; }
+  .brand__copy strong { font-size: 1.1rem; }
+  .brand__copy small { font-size: 0.8rem; }
+  .site-navigation a, .nav-text-button { padding: 0.85rem 1.05rem; font-size: 1rem; }
+  .icon-button { inline-size: 4rem; }
+  .telegram-button { padding: 1rem 1.35rem; font-size: 1rem; }
+  .hero { min-block-size: 100svh; }
+  .hero h1 { font-size: 13rem; }
+  .hero__description { max-inline-size: 60rem; font-size: 1.65rem; }
+  .button { min-block-size: 5rem; padding-inline: 2.4rem; font-size: 1.3rem; }
+  .anime-grid { gap: 2.5rem; }
+  .anime-card__body { padding: 1.35rem; }
+  .genre-card { min-block-size: 13rem; padding: 1.6rem; }
+}
+
+/* Safe landscape phones. */
+@media (orientation: landscape) and (max-height: 36rem) and (max-width: 64rem) {
+  .hero { min-block-size: 42rem; }
+  .hero__content { padding-block-start: calc(var(--header-height) + var(--safe-top) + 2.5rem); }
+  .mobile-bottom-nav { inset-block-end: max(0.35rem, var(--safe-bottom)); }
+}
+
+@media (max-width: 47.99rem) {
+  body[data-page="home"] { padding-block-end: calc(var(--bottom-nav-height) + var(--safe-bottom) + 1rem); }
+  .hero__orb { animation: none; }
+  .community-banner { align-items: start; flex-direction: column; }
+  .site-footer__inner { grid-template-columns: 1fr; padding-block-end: calc(var(--bottom-nav-height) + var(--safe-bottom) + 3rem); }
+  .footer-bottom { flex-direction: column; align-items: start; }
+  .footer-social { grid-row: auto; }
+}
+
+@media (max-width: 39.99rem) {
+  .hero__scroll { display: none; }
+  .hero__stats { margin-block-start: 2rem; }
+  .section-heading { align-items: start; }
+  .section-link { margin-block-start: 0.35rem; }
+  .menu-layout { grid-template-columns: 1fr; }
+  .menu-group:first-child { grid-column: auto; }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .glass-surface, .overlay__backdrop { backdrop-filter: none; -webkit-backdrop-filter: none; }
+  .glass-surface { background: #0c0b11; }
+}
+
+/* KING profile card */
+@media (max-width: 39.99rem) {
+  .king-profile-section { margin-block-start: -2rem; }
+  .king-profile-card { justify-items: center; padding: 1.25rem 1rem; text-align: center; }
+  .king-profile-card__identity { align-items: center; }
+  .king-profile-card__identity strong { max-inline-size: 18ch; }
+  .king-profile-card__action { justify-content: center; }
+  .king-profile-card__atmosphere::after { display: none; }
+  .official-channel-card { justify-items: center; text-align: center; }
+  .official-channel-card__identity { align-items: center; }
+  .official-channel-card__footer { inline-size: 100%; flex-direction: column; }
+}
+
+@media (min-width: 40rem) {
+  .king-profile-card { grid-template-columns: auto auto minmax(0, 1fr); }
+  .king-profile-card__action { grid-column: 2 / -1; justify-content: flex-start; }
+}
+
+@media (min-width: 64rem) {
+  .king-profile-card { grid-template-columns: auto auto minmax(0, 1fr) auto; }
+  .king-profile-card__action { grid-column: auto; justify-content: flex-end; }
+}
+
+@media (min-width: 80rem) {
+  .profile-card-grid { grid-template-columns: minmax(0, 1.55fr) minmax(20rem, 0.85fr); align-items: stretch; }
+  .king-profile-entry { display: flex; min-inline-size: 0; flex-direction: column; }
+  .king-profile-card { flex: 1; }
+}
+
+@media (min-width: 120rem) {
+  .king-profile-card { min-block-size: 11rem; padding-inline: 2.5rem; }
+  .king-profile-card__avatar { inline-size: 8rem; }
+  .king-profile-card__identity strong { font-size: 2.8rem; }
+  .official-channel-card { min-block-size: 11rem; padding-inline: 2.5rem; }
+}
+
+@media (min-width: 240rem) {
+  .king-profile-card { min-block-size: 15rem; gap: 4rem; padding-inline: 4rem; border-radius: 2.4rem; }
+  .king-profile-card__crown { inline-size: 6.5rem; font-size: 3rem; }
+  .king-profile-card__avatar { inline-size: 11rem; }
+  .king-profile-card__identity small { font-size: 0.9rem; }
+  .king-profile-card__identity strong { font-size: 4rem; }
+  .king-profile-card__identity > span, .king-profile-card__action { font-size: 1.4rem; }
+  .king-profile-card__action i { inline-size: 4.5rem; }
+  .king-profile-card:focus-visible { box-shadow: 0 0 0 4px #050507, 0 0 0 8px var(--color-accent-hot), var(--shadow-purple-strong); }
+  .official-channel-card { min-block-size: 15rem; gap: 2rem; padding-inline: 3rem; border-radius: 2.4rem; }
+  .official-channel-card__logo { inline-size: 9rem; }
+  .official-channel-card__identity small { font-size: 0.9rem; }
+  .official-channel-card__identity strong { font-size: 4rem; }
+  .official-channel-card__identity > span, .official-channel-card__action { font-size: 1.35rem; }
+  .official-channel-card__action > i { inline-size: 4rem; }
+  .official-channel-card:focus-visible { box-shadow: 0 0 0 4px #050507, 0 0 0 8px var(--color-accent-hot), var(--shadow-purple-strong); }
+}
+
+/* Anime detail page: mobile-first adaptive composition. */
+@media (max-width: 29.99rem) {
+  .anime-detail-hero__shell { padding-block-start: calc(var(--header-height) + var(--safe-top) + 1.5rem); }
+  .anime-detail-hero__layout { margin-block-start: 1.5rem; }
+  .detail-poster { inline-size: min(68vw, 13.5rem); }
+  .anime-detail-info h1 { font-size: clamp(2rem, 12vw, 3rem); }
+  .anime-detail-actions .button { flex: 1 1 100%; }
+  .anime-detail-info__note { font-size: 0.72rem; }
+  .detail-panel { border-radius: var(--radius-large); }
+  .detail-section-heading--split { align-items: start; flex-direction: column; }
+  .detail-section-heading__accent { inline-size: 100%; }
+  .detail-empty-state { align-items: start; }
+  .episode-card { grid-template-columns: 4.2rem minmax(0, 1fr); }
+  .episode-card__watch { grid-column: 1 / -1; inline-size: 100%; }
+}
+
+@media (min-width: 40rem) {
+  .anime-detail-hero__layout { grid-template-columns: minmax(13rem, 17rem) minmax(0, 1fr); }
+  .detail-poster { inline-size: 100%; margin-inline: 0; }
+  .anime-detail-info h1 { font-size: clamp(2.8rem, 7vw, 5.2rem); }
+  .episode-card { grid-template-columns: 7rem minmax(0, 1fr) auto; padding: 0.8rem; }
+}
+
+@media (min-width: 48rem) {
+  body[data-page="anime-detail"] { padding-block-end: 0; }
+  .anime-detail-hero__shell { padding-block-start: calc(var(--header-height) + var(--safe-top) + 3.5rem); }
+  .anime-detail-hero__layout { gap: clamp(2.5rem, 6vw, 4.5rem); }
+  .anime-detail-body { padding-block-start: clamp(4rem, 7vw, 7rem); }
+  .related-anime-grid { --card-min-width: 10.5rem; }
+}
+
+@media (min-width: 64rem) {
+  .anime-detail-hero { min-block-size: max(52rem, 100svh); }
+  .anime-detail-hero__layout { grid-template-columns: minmax(17rem, 21rem) minmax(0, 1fr); }
+  .anime-detail-info h1 { font-size: clamp(4rem, 6vw, 6.5rem); }
+  .detail-poster { max-inline-size: 21rem; }
+  .anime-detail-actions { gap: 0.9rem; }
+  .episode-card { grid-template-columns: 9rem minmax(0, 1fr) auto; }
+}
+
+@media (min-width: 96rem) {
+  .anime-detail-hero__layout { grid-template-columns: minmax(19rem, 23rem) minmax(0, 1fr); gap: 6rem; }
+  .detail-poster { max-inline-size: 23rem; }
+  .anime-detail-info h1 { max-inline-size: 20ch; }
+  .related-anime-grid { --card-min-width: 12rem; }
+}
+
+@media (min-width: 120rem) {
+  .anime-detail-hero__shell { padding-block-end: 10rem; }
+  .anime-detail-hero__layout { grid-template-columns: 25rem minmax(0, 1fr); gap: 7rem; }
+  .detail-poster { max-inline-size: 25rem; }
+  .anime-detail-info h1 { font-size: clamp(5.5rem, 5.4vw, 7.5rem); }
+  .anime-detail-info__note { max-inline-size: 52rem; }
+  .detail-panel { padding: 3.5rem; }
+}
+
+@media (min-width: 160rem) {
+  .anime-detail-hero__layout { grid-template-columns: 28rem minmax(0, 1fr); gap: 9rem; }
+  .detail-poster { max-inline-size: 28rem; }
+  .anime-detail-info h1 { font-size: 8.5rem; }
+  .related-anime-grid { --card-min-width: 15rem; }
+}
+
+@media (min-width: 240rem) {
+  .anime-detail-hero__layout { grid-template-columns: 36rem minmax(0, 1fr); gap: 12rem; }
+  .detail-poster { max-inline-size: 36rem; }
+  .anime-detail-info h1 { font-size: 11rem; }
+  .anime-detail-info__eyebrow b { font-size: 0.95rem; }
+  .anime-detail-actions .button { min-block-size: 5rem; }
+  .detail-section-heading h2 { font-size: 4.8rem; }
+  .detail-empty-state__icon { inline-size: 5rem; }
+}
+
+@media (max-width: 47.99rem) {
+  body[data-page="anime-detail"] { padding-block-end: calc(var(--bottom-nav-height) + var(--safe-bottom) + 1rem); }
+  body[data-page="anime-detail"] .site-footer__inner { padding-block-end: calc(var(--bottom-nav-height) + var(--safe-bottom) + 3rem); }
+}
+
+@media (orientation: landscape) and (max-height: 36rem) and (max-width: 64rem) {
+  .anime-detail-hero { min-block-size: 48rem; }
+  .anime-detail-hero__shell { padding-block-start: calc(var(--header-height) + var(--safe-top) + 2rem); }
+}
+
+/* Subtitle request: adaptive phone-to-TV composition. */
+@media (max-width: 29.99rem) {
+  .subtitle-request-card { grid-template-columns: auto minmax(0, 1fr); gap: 0.85rem; border-radius: var(--radius-large); }
+  .subtitle-request-card__icon { inline-size: 3.45rem; border-radius: 1rem; }
+  .subtitle-request-card__copy strong { font-size: 1.25rem; }
+  .subtitle-request-card__action { grid-column: 1 / -1; inline-size: 100%; }
+  .subtitle-request-dialog { inset-inline: 0.4rem; inline-size: calc(100% - 0.8rem); border-radius: var(--radius-large); }
+  .subtitle-request-dialog .overlay__header { align-items: start; }
+  .subtitle-request-dialog .overlay__header p { max-inline-size: 18rem; }
+  .subtitle-request-dialog__body { padding-inline: 0.85rem; }
+  .subtitle-request-preview { padding: 0.85rem; }
+  .subtitle-image-preview { inline-size: min(100%, 10rem); }
+}
+
+@media (min-width: 48rem) {
+  .subtitle-request-dialog__body { grid-template-columns: minmax(13rem, 0.72fr) minmax(0, 1.28fr); align-items: stretch; }
+  .subtitle-request-preview { display: flex; flex-direction: column; }
+  .subtitle-image-preview { inline-size: min(100%, 15rem); }
+}
+
+@media (min-width: 120rem) {
+  .subtitle-request-card { min-block-size: 9rem; padding-inline: 2.25rem; }
+  .subtitle-request-dialog { inline-size: min(calc(100% - 3rem), 84rem); }
+}
+
+@media (min-width: 240rem) {
+  .subtitle-request-card { min-block-size: 13rem; gap: 3rem; padding-inline: 3.5rem; border-radius: 2.4rem; }
+  .subtitle-request-card__icon { inline-size: 8rem; }
+  .subtitle-request-card__copy strong { font-size: 3.2rem; }
+  .subtitle-request-card__copy > span, .subtitle-request-card__action { font-size: 1.35rem; }
+  .subtitle-request-dialog { inline-size: min(calc(100% - 6rem), 110rem); border-radius: 2.4rem; }
+  .subtitle-request-dialog__body { grid-template-columns: 32rem minmax(0, 1fr); }
+  .subtitle-image-preview { inline-size: 22rem; }
+}
+
+@media (orientation: landscape) and (max-height: 36rem) and (max-width: 64rem) {
+  .subtitle-request-dialog { inset-block: max(0.35rem, var(--safe-top)) max(0.35rem, var(--safe-bottom)); max-block-size: calc(100dvh - max(0.7rem, var(--safe-top) + var(--safe-bottom))); }
+}
+
+/* Cosmic Ring Menu: compact portal on phones, full radial system above tablet. */
+@media (max-width: 29.99rem) {
+  .menu-trigger-card { gap: 0.35rem; padding-inline: 0.45rem 0.58rem; }
+  .menu-trigger-card__rune { inline-size: 1.45rem; }
+  .cosmic-menu__header { align-items: flex-start; }
+  .cosmic-menu__header h2 { font-size: 1.2rem; }
+  .cosmic-ring { gap: 0.55rem; padding: 0.7rem; }
+  .cosmic-core { inline-size: 7.5rem; }
+  .cosmic-node { min-block-size: 4.6rem; gap: 0.5rem; padding: 0.55rem; }
+  .cosmic-node > span { inline-size: 1.9rem; }
+  .cosmic-node strong { font-size: 0.7rem; }
+  .cosmic-node strong[lang="en"] { font-size: 0.54rem; }
+  .cosmic-menu__hint { max-inline-size: 24rem; margin-inline: auto; }
+}
+
+@media (min-width: 48rem) {
+  .cosmic-menu__panel { overflow: hidden; }
+  .cosmic-menu__stage { padding-block: 0.5rem; }
+  .cosmic-ring { display: block; inline-size: min(74vmin, 42rem); aspect-ratio: 1; padding: 0; border-radius: 50%; }
+  .cosmic-ring::before { inset: 5.5%; }
+  .cosmic-ring::after { inset: 15%; }
+  .cosmic-core { position: absolute; inset: 50% auto auto 50%; inline-size: 32%; grid-column: auto; translate: -50% -50%; }
+  .cosmic-node { position: absolute; inline-size: clamp(6.5rem, 13vmin, 8.75rem); aspect-ratio: 1; min-block-size: 0; flex-direction: column; justify-content: center; gap: 0.45rem; padding: 0.65rem; border-radius: 50%; text-align: center; }
+  .cosmic-node > span { inline-size: clamp(2rem, 4vmin, 2.7rem); }
+  .cosmic-node--1 { inset-block-start: 2%; left: 50%; transform: translate(-50%, 0); }
+  .cosmic-node--2 { inset-block-start: 14%; left: 79%; transform: translate(-50%, -50%); }
+  .cosmic-node--3 { inset-block-start: 50%; left: 98%; transform: translate(-100%, -50%); }
+  .cosmic-node--4 { inset-block-start: 86%; left: 79%; transform: translate(-50%, -50%); }
+  .cosmic-node--5 { inset-block-start: 98%; left: 50%; transform: translate(-50%, -100%); }
+  .cosmic-node--6 { inset-block-start: 86%; left: 21%; transform: translate(-50%, -50%); }
+  .cosmic-node--7 { inset-block-start: 50%; left: 2%; transform: translate(0, -50%); }
+  .cosmic-node--8 { inset-block-start: 14%; left: 21%; transform: translate(-50%, -50%); }
+}
+
+@media (min-width: 64rem) {
+  .cosmic-ring { inline-size: min(78vmin, 50rem); }
+  .cosmic-node { inline-size: clamp(7rem, 12vmin, 9.5rem); }
+}
+
+@media (min-width: 120rem) {
+  .menu-trigger-card { min-block-size: 3.5rem; padding-inline: 0.9rem 1.05rem; font-size: 0.9rem; }
+  .menu-trigger-card__rune { inline-size: 2.1rem; }
+  .cosmic-ring { inline-size: min(76vmin, 60rem); }
+  .cosmic-node { inline-size: clamp(8.5rem, 10vmin, 11rem); }
+  .cosmic-node strong { font-size: 1.05rem; }
+  .cosmic-node strong[lang="en"] { font-size: 0.82rem; }
+  .cosmic-menu__hint { font-size: 0.9rem; }
+}
+
+@media (min-width: 160rem) {
+  .cosmic-ring { inline-size: min(74vmin, 70rem); }
+  .cosmic-node { inline-size: 12rem; }
+  .cosmic-core__rune { font-size: 1.6rem; }
+  .cosmic-core strong { font-size: 0.9rem; }
+  .cosmic-core small { font-size: 0.82rem; }
+}
+
+@media (min-width: 240rem) {
+  .menu-trigger-card { min-block-size: 5rem; gap: 0.85rem; padding-inline: 1.2rem 1.5rem; border-radius: 1.25rem; font-size: 1.25rem; }
+  .menu-trigger-card__rune { inline-size: 3rem; }
+  .cosmic-menu__header { padding-inline: max(2.5rem, var(--safe-right)) max(2.5rem, var(--safe-left)); }
+  .cosmic-menu__header > div > span { font-size: 1rem; }
+  .cosmic-menu__header h2 { font-size: 3.2rem; }
+  .cosmic-menu__close { inline-size: 5rem; }
+  .cosmic-ring { inline-size: min(72vmin, 86rem); }
+  .cosmic-node { inline-size: 15rem; border-width: 2px; }
+  .cosmic-node > span { inline-size: 4rem; font-size: 1.35rem; }
+  .cosmic-node strong { font-size: 1.35rem; }
+  .cosmic-node strong[lang="en"] { font-size: 1.02rem; }
+  .cosmic-menu__hint { font-size: 1.2rem; }
+}
+
+@media (orientation: landscape) and (max-height: 36rem) and (max-width: 47.99rem) {
+  .cosmic-menu__panel { overflow-y: auto; }
+  .cosmic-menu__stage { align-items: start; }
+  .cosmic-ring { margin-block-end: 0.5rem; }
+}

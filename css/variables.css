@@ -1,0 +1,109 @@
+:root {
+  /* Core color system */
+  --color-black: #000000;
+  --color-background: #050507;
+  --color-background-soft: #08080c;
+  --color-surface: #0b0a10;
+  --color-surface-raised: #111019;
+  --color-surface-glass: rgb(13 12 19 / 78%);
+  --color-surface-glass-strong: rgb(8 7 12 / 92%);
+  --color-text-primary: #f8f6ff;
+  --color-text-secondary: #aaa4b7;
+  --color-text-muted: #706a7c;
+  --color-accent: #a855f7;
+  --color-accent-hot: #c026ff;
+  --color-accent-electric: #8b3dff;
+  --color-accent-deep: #7c3aed;
+  --color-accent-pale: #d8b4fe;
+  --color-accent-glow: rgb(168 85 247 / 42%);
+  --color-border: rgb(214 192 255 / 12%);
+  --color-border-strong: rgb(192 132 252 / 30%);
+  --color-overlay: rgb(2 2 5 / 82%);
+  --color-success: #66e6bd;
+
+  /* Spacing */
+  --space-0: 0;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --section-space: clamp(4.5rem, 9vw, 9rem);
+
+  /* Typography */
+  --font-family-kurdish: "Noto Sans Arabic", "Readex Pro", Tahoma, Arial, sans-serif;
+  --font-family-ui: "Readex Pro", "Noto Sans Arabic", Tahoma, Arial, sans-serif;
+  --font-family-latin: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+  --font-family-base: var(--font-family-kurdish);
+  --font-size-xs: clamp(0.75rem, 0.72rem + 0.11vw, 0.875rem);
+  --font-size-small: clamp(0.875rem, 0.82rem + 0.18vw, 1.025rem);
+  --font-size-base: clamp(1rem, 0.94rem + 0.22vw, 1.175rem);
+  --font-size-large: clamp(1.2rem, 1.07rem + 0.5vw, 1.65rem);
+  --font-size-title: clamp(1.9rem, 1.45rem + 1.85vw, 3.8rem);
+  --font-size-display: clamp(3rem, 1.5rem + 7vw, 8.5rem);
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-black: 900;
+  --line-height-body: 1.85;
+  --line-height-heading: 1.38;
+  --line-height-ui: 1.55;
+  --line-height-display: 1.05;
+
+  /* Radius */
+  --radius-small: 0.5rem;
+  --radius-medium: 0.85rem;
+  --radius-large: 1.35rem;
+  --radius-xl: 2rem;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-small: 0 8px 30px rgb(0 0 0 / 28%);
+  --shadow-card: 0 22px 50px rgb(0 0 0 / 38%);
+  --shadow-overlay: 0 40px 100px rgb(0 0 0 / 70%);
+  --shadow-purple: 0 0 34px rgb(139 61 255 / 22%);
+  --shadow-purple-strong: 0 0 50px rgb(168 85 247 / 34%);
+
+  /* Layer system */
+  --z-background: -1;
+  --z-base: 0;
+  --z-content: 10;
+  --z-navigation: 100;
+  --z-bottom-navigation: 200;
+  --z-overlay: 500;
+  --z-modal: 1000;
+  --z-intro: 2000;
+
+  /* Motion */
+  --transition-fast: 150ms ease;
+  --transition-base: 260ms ease;
+  --transition-slow: 500ms ease;
+  --transition-cinematic: 800ms cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Fluid containers */
+  --container-reading: 46rem;
+  --container-default: 92rem;
+  --container-wide: 112rem;
+  --container-ultrawide: 132rem;
+  --container-gutter: clamp(1rem, 3.1vw, 4.5rem);
+
+  /* Component sizing */
+  --header-height: 4.75rem;
+  --bottom-nav-height: 4.15rem;
+  --card-min-width: 8.25rem;
+  --focus-ring: 0 0 0 3px rgb(5 5 7), 0 0 0 5px rgb(192 38 255 / 85%);
+
+  /* Device safe areas */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+}
+
+/* Breakpoints: 320 / 480 / 640 / 768 / 1024 / 1280 / 1536 / 1920 / 2560 / 3840. */

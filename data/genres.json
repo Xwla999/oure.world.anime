@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "description": "Phase 2 fictional interface genres.",
+  "genres": [
+    { "slug": "action", "name": "Action", "nameKurdish": "هەڵچوون" },
+    { "slug": "adventure", "name": "Adventure", "nameKurdish": "سەرکێشی" },
+    { "slug": "fantasy", "name": "Fantasy", "nameKurdish": "فانتازیا" },
+    { "slug": "romance", "name": "Romance", "nameKurdish": "ڕۆمانسی" },
+    { "slug": "comedy", "name": "Comedy", "nameKurdish": "کۆمیدی" },
+    { "slug": "mystery", "name": "Mystery", "nameKurdish": "نهێنی" },
+    { "slug": "drama", "name": "Drama", "nameKurdish": "دراما" },
+    { "slug": "sci-fi", "name": "Sci-Fi", "nameKurdish": "زانستی خەیاڵی" }
+  ]
+}

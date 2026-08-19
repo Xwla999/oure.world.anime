@@ -1,0 +1,162 @@
+@keyframes dragon-fire-spin {
+  to { transform: rotate(1turn); }
+}
+
+@keyframes dragon-fire-pulse {
+  0%, 100% { opacity: 0.32; transform: scale(0.96); }
+  50% { opacity: 0.75; transform: scale(1.03); }
+}
+
+@keyframes energy-scan {
+  0% { transform: translateX(-130%); opacity: 0; }
+  15% { opacity: 1; }
+  75% { opacity: 0.8; }
+  100% { transform: translateX(230%); opacity: 0; }
+}
+
+@keyframes ambient-drift {
+  0%, 100% { translate: 0 0; scale: 1; }
+  50% { translate: 3% -4%; scale: 1.08; }
+}
+
+@keyframes scroll-pulse {
+  0% { transform: translateY(-100%); opacity: 0; }
+  30% { opacity: 1; }
+  100% { transform: translateY(180%); opacity: 0; }
+}
+
+.dragon-fire {
+  position: relative;
+  isolation: isolate;
+}
+
+.dragon-fire::before,
+.dragon-fire::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  border-radius: inherit;
+  opacity: 0;
+  transition: opacity var(--transition-base), filter var(--transition-base);
+}
+
+.dragon-fire::before {
+  inset: -2px;
+  z-index: -1;
+  padding: 1px;
+  background: conic-gradient(from 0deg, transparent 0 12%, #6d28d9 18%, #c026ff 27%, #f0abfc 31%, transparent 39% 58%, #7c3aed 67%, #c026ff 74%, transparent 84%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+.dragon-fire::after {
+  inset: -7px;
+  z-index: -2;
+  background:
+    radial-gradient(circle at 15% 80%, rgb(192 38 255 / 65%) 0 1px, transparent 2px),
+    radial-gradient(circle at 84% 15%, rgb(216 180 254 / 55%) 0 1px, transparent 2px),
+    radial-gradient(ellipse at center, rgb(126 34 206 / 26%), transparent 68%);
+  filter: blur(7px);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dragon-fire:hover::before,
+  .dragon-fire:hover::after { opacity: 1; }
+  .dragon-fire:hover::before { animation: dragon-fire-spin 2.6s linear infinite; }
+  .dragon-fire:hover::after { animation: dragon-fire-pulse 1.8s ease-in-out infinite; }
+}
+
+.dragon-fire:focus-visible::before,
+.dragon-fire:focus-visible::after,
+.dragon-fire:active::before,
+.dragon-fire:active::after,
+.dragon-fire.is-transition-activated::before,
+.dragon-fire.is-transition-activated::after,
+.dragon-fire.is-active::before,
+.dragon-fire.is-active::after { opacity: 1; }
+
+.dragon-fire:focus-visible::before,
+.dragon-fire.is-transition-activated::before,
+.dragon-fire.is-active::before { animation: dragon-fire-spin 3s linear infinite; }
+
+.dragon-fire.is-transition-activated::after { animation: dragon-fire-pulse 700ms ease-out both; }
+
+.dragon-fire:active::after { filter: blur(11px); }
+
+.reveal { opacity: 1; transform: none; }
+
+.reveal.is-reveal-ready {
+  opacity: 0;
+  transform: translateY(2rem);
+  transition: opacity 800ms var(--ease-out-expo), transform 800ms var(--ease-out-expo);
+}
+
+.reveal.is-visible { opacity: 1; transform: none; }
+
+.overlay:not([hidden]) .overlay__backdrop { animation: overlay-fade 360ms ease both; }
+.overlay:not([hidden]) .overlay__panel { animation: panel-enter 620ms var(--ease-out-expo) both; }
+
+@keyframes overlay-fade { from { opacity: 0; } }
+@keyframes panel-enter { from { opacity: 0; transform: translateY(-1.5rem) scale(0.985); } }
+
+@keyframes cosmic-panel-enter {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes cosmic-stage-enter {
+  from { opacity: 0; scale: 0.9; filter: blur(10px); }
+  to { opacity: 1; scale: 1; filter: blur(0); }
+}
+
+@keyframes cosmic-node-enter {
+  from { opacity: 0; scale: 0.72; }
+  to { opacity: 1; scale: 1; }
+}
+
+@keyframes cosmic-ring-rotate {
+  to { rotate: 1turn; }
+}
+
+@keyframes cosmic-core-breathe {
+  0%, 100% { box-shadow: 0 0 0 0.55rem rgb(168 85 247 / 3%), 0 0 3rem rgb(126 34 206 / 18%), inset 0 0 2rem rgb(168 85 247 / 8%); }
+  50% { box-shadow: 0 0 0 0.65rem rgb(168 85 247 / 5%), 0 0 4rem rgb(168 85 247 / 28%), inset 0 0 2.5rem rgb(192 38 255 / 12%); }
+}
+
+@keyframes cosmic-stage-exit {
+  to { opacity: 0; scale: 0.94; filter: blur(8px); }
+}
+
+@keyframes cosmic-backdrop-exit {
+  to { opacity: 0; }
+}
+
+.cosmic-menu:not([hidden]) .cosmic-menu__panel { animation: cosmic-panel-enter 360ms ease both; }
+.cosmic-menu:not([hidden]) .cosmic-menu__stage { animation: cosmic-stage-enter 620ms var(--ease-out-expo) both; }
+.cosmic-menu:not([hidden]) .cosmic-node { animation: cosmic-node-enter 480ms var(--ease-out-expo) both; }
+.cosmic-menu:not([hidden]) .cosmic-node--1 { animation-delay: 80ms; }
+.cosmic-menu:not([hidden]) .cosmic-node--2 { animation-delay: 115ms; }
+.cosmic-menu:not([hidden]) .cosmic-node--3 { animation-delay: 150ms; }
+.cosmic-menu:not([hidden]) .cosmic-node--4 { animation-delay: 185ms; }
+.cosmic-menu:not([hidden]) .cosmic-node--5 { animation-delay: 220ms; }
+.cosmic-menu:not([hidden]) .cosmic-node--6 { animation-delay: 255ms; }
+.cosmic-menu:not([hidden]) .cosmic-node--7 { animation-delay: 290ms; }
+.cosmic-menu:not([hidden]) .cosmic-node--8 { animation-delay: 325ms; }
+.cosmic-menu:not([hidden]) .cosmic-ring::before { animation: cosmic-ring-rotate 24s linear infinite; }
+.cosmic-menu:not([hidden]) .cosmic-core { animation: cosmic-core-breathe 4.5s ease-in-out infinite; }
+.cosmic-menu.is-closing .overlay__backdrop { animation: cosmic-backdrop-exit 260ms ease both; }
+.cosmic-menu.is-closing .cosmic-menu__stage,
+.cosmic-menu.is-closing .cosmic-menu__hint { animation: cosmic-stage-exit 260ms ease both; }
+.cosmic-menu.is-closing .cosmic-menu__panel { animation: cosmic-panel-enter 260ms ease reverse both; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+  .reveal.is-reveal-ready { opacity: 1; transform: none; }
+}

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ckb" dir="rtl">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#050507">
+    <meta name="description" content="زانیاری وردی ئەنیمی لە OUR WORLD ANIME.">
+    <title>ئەنیمی | OUR WORLD ANIME</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Noto+Sans+Arabic:wght@400;500;600;700;800&amp;family=Readex+Pro:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="../css/main.css">
+  </head>
+  <body data-page="anime-detail" data-root-path="..">
+    <a class="skip-link" href="#main-content">بازدان بۆ ناوەڕۆکی سەرەکی</a>
+
+    <header class="site-header" data-site-header>
+      <div class="site-header__inner glass-surface">
+        <a class="brand dragon-fire" href="../index.html" aria-label="OUR WORLD ANIME — سەرەتا">
+          <span class="brand__mark" aria-hidden="true"><span>OW</span></span>
+          <span class="brand__copy" lang="en"><strong>OUR WORLD</strong><small>ANIME</small></span>
+        </a>
+        <nav class="site-navigation" aria-label="ڕێنوێنی سەرەکی">
+          <a class="dragon-fire" href="../index.html">سەرەتا</a>
+          <a class="dragon-fire is-active" href="anime.html" aria-current="page">ئەنیمی</a>
+          <a class="dragon-fire" href="../index.html#new-episodes">ئەڵقەی نوێ</a>
+          <a class="dragon-fire" href="../index.html#trending">ترێند</a>
+          <a class="dragon-fire" href="genres.html">ژانەرەکان</a>
+          <button class="nav-text-button dragon-fire" type="button" data-search-open>گەڕان</button>
+          <a class="dragon-fire" href="browse.html">گەڕان بەناو</a>
+          <a class="dragon-fire" href="about.html">دەربارە</a>
+        </nav>
+        <div class="site-header__actions">
+          <button class="telegram-button dragon-fire" type="button" aria-disabled="true" title="بەستەری تێلەگرام دواتر زیاد دەکرێت"><span aria-hidden="true">↗</span><span>Telegram</span></button>
+          <button class="icon-button search-toggle dragon-fire" type="button" data-search-open aria-label="کردنەوەی گەڕان"><span class="icon icon--search" aria-hidden="true"></span></button>
+          <button class="icon-button menu-toggle dragon-fire" type="button" data-menu-open aria-label="کردنەوەی لیستی هەموو بەشەکان" aria-expanded="false" aria-controls="fullscreen-menu"><span class="icon icon--menu" aria-hidden="true"></span></button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="anime-detail-page" data-anime-page>
+      <section class="anime-page-state anime-page-state--loading" data-anime-loading aria-live="polite">
+        <span class="anime-page-state__mark" aria-hidden="true">OW</span>
+        <p>زانیارییەکان بار دەکرێن...</p>
+      </section>
+
+      <section class="anime-page-state anime-page-state--error" data-anime-error hidden aria-labelledby="anime-error-title">
+        <span class="anime-page-state__code" lang="en">404 / ANIME SIGNAL LOST</span>
+        <h1 id="anime-error-title">زنجیرەکە نەدۆزرایەوە.</h1>
+        <p data-anime-error-message>زنجیرەکە نەدۆزرایەوە.</p>
+        <a class="button button--primary dragon-fire" href="../index.html">گەڕانەوە بۆ سەرەتا</a>
+      </section>
+
+      <article data-anime-detail hidden>
+        <section class="anime-detail-hero" aria-labelledby="anime-detail-title">
+          <div class="anime-detail-hero__media" aria-hidden="true">
+            <img class="anime-detail-hero__banner" data-detail-banner alt="" hidden>
+            <div class="anime-detail-hero__atmosphere"></div>
+            <div class="anime-detail-hero__overlay"></div>
+          </div>
+
+          <div class="anime-detail-hero__shell page-container">
+            <a class="detail-back dragon-fire" href="../index.html" data-back-control><span aria-hidden="true">→</span><span>گەڕانەوە</span></a>
+            <div class="anime-detail-hero__layout">
+              <figure class="detail-poster dragon-fire">
+                <div class="detail-poster__frame">
+                  <img data-detail-poster alt="" fetchpriority="high" decoding="async" hidden>
+                  <div class="detail-poster__fallback" data-detail-poster-fallback hidden dir="auto"></div>
+                  <span class="detail-poster__shine" aria-hidden="true"></span>
+                </div>
+              </figure>
+
+              <div class="anime-detail-info">
+                <div class="anime-detail-info__eyebrow"><span></span><b lang="en">OUR WORLD ORIGINAL VIEW</b></div>
+                <h1 id="anime-detail-title" data-detail-title dir="auto"></h1>
+                <p class="anime-detail-info__english" data-detail-english lang="en" dir="ltr" hidden></p>
+                <p class="anime-detail-info__japanese" data-detail-japanese lang="ja" dir="ltr" hidden></p>
+
+                <dl class="anime-detail-meta" data-detail-meta hidden></dl>
+
+                <section class="anime-detail-genres" data-detail-genres-section hidden aria-labelledby="detail-genres-title">
+                  <h2 id="detail-genres-title" class="sr-only">ژانەرەکان</h2>
+                  <div class="anime-detail-genres__list" data-detail-genres></div>
+                </section>
+
+                <div class="anime-detail-actions">
+                  <a class="button button--primary dragon-fire detail-watch-button" href="#episodes"><span class="button__play" aria-hidden="true">▶</span><span>دەستپێکردنی بینین</span></a>
+                  <a class="button button--secondary dragon-fire" href="#episodes"><span>ئەڵقەکان</span><span aria-hidden="true">↓</span></a>
+                  <button class="button button--secondary dragon-fire detail-favorite" type="button" data-favorite-button aria-pressed="false"><span aria-hidden="true">♡</span><span data-favorite-label>زیادکردن بۆ دڵخوازەکان</span></button>
+                </div>
+
+                <p class="anime-detail-info__note"><span aria-hidden="true"></span> زانیارییە پشتڕاستنەکراوەکان تا کاتی زیادکردنی داتای ڕاستەقینە نیشان نادرێن.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="anime-detail-body page-container">
+          <section class="detail-panel detail-story reveal" data-detail-story hidden aria-labelledby="story-title">
+            <div class="detail-section-heading"><span class="section-kicker">چیرۆک و وردەکاری</span><h2 id="story-title">دەربارەی زنجیرەکە</h2></div>
+            <p data-detail-description></p>
+          </section>
+
+          <section class="detail-panel detail-episodes reveal" id="episodes" aria-labelledby="episodes-title">
+            <div class="detail-section-heading detail-section-heading--split">
+              <div><span class="section-kicker">EPISODE ARCHIVE</span><h2 id="episodes-title">ئەڵقەکان</h2></div>
+              <span class="detail-section-heading__accent" aria-hidden="true"></span>
+            </div>
+            <div class="episode-list" data-episode-list hidden></div>
+            <div class="detail-empty-state" data-episode-empty>
+              <span class="detail-empty-state__icon" aria-hidden="true">▷</span>
+              <div><h3>هێشتا ئەڵقەکان زیاد نەکراون.</h3><p>کاتێک فایلە ڤیدیۆییەکان ئامادە بن، لەم بەشەدا دەردەکەون.</p></div>
+            </div>
+          </section>
+
+          <section class="detail-related reveal" aria-labelledby="related-title">
+            <div class="section-heading"><div><span class="section-kicker">دەروازەی داهاتوو</span><h2 id="related-title">ڕەنگە حەزت لەمەش بێت</h2><p>زنجیرەی تر لە جیهانی OUR WORLD ANIME</p></div><a class="section-link dragon-fire" href="browse.html">هەمووی ببینە <span aria-hidden="true">←</span></a></div>
+            <div class="anime-grid related-anime-grid" data-related-grid aria-live="polite"></div>
+          </section>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner page-container">
+        <div class="footer-brand"><a class="brand" href="../index.html"><span class="brand__mark" aria-hidden="true"><span>OW</span></span><span class="brand__copy" lang="en"><strong>OUR WORLD</strong><small>ANIME</small></span></a><p>جیهانێکی تاریک، چیرۆکێکی بێ سنوور.</p></div>
+        <nav class="footer-nav" aria-label="ڕێنوێنی پێپەڕە"><a href="../index.html">سەرەتا</a><a href="anime.html">ئەنیمی</a><a href="browse.html">گەڕان بەناو</a><a href="genres.html">ژانەرەکان</a><a href="about.html">دەربارە</a></nav>
+        <div class="footer-social" aria-label="بەستەرە کۆمەڵایەتییەکان — لە داهاتوودا"><span aria-hidden="true">T</span><span aria-hidden="true">X</span><span aria-hidden="true">D</span></div>
+        <div class="footer-bottom"><p>© <span data-current-year></span> OUR WORLD ANIME. هەموو مافەکان پارێزراون.</p><p class="developer-credit"><span></span> Developer Mahmoud</p></div>
+      </div>
+    </footer>
+
+    <nav class="mobile-bottom-nav glass-surface" aria-label="ڕێنوێنی خوارەوەی مۆبایل">
+      <a href="../index.html"><span aria-hidden="true">⌂</span><small>سەرەتا</small></a><a class="is-active" href="anime.html" aria-current="page"><span aria-hidden="true">◫</span><small>ئەنیمی</small></a><a href="../index.html#new-episodes"><span aria-hidden="true">✦</span><small>نوێ</small></a><button type="button" data-search-open><span class="icon icon--search" aria-hidden="true"></span><small>گەڕان</small></button><button type="button" data-menu-open aria-expanded="false" aria-controls="fullscreen-menu"><span class="icon icon--menu" aria-hidden="true"></span><small>مێنیو</small></button>
+    </nav>
+
+    <div class="overlay fullscreen-menu" id="fullscreen-menu" data-menu-overlay hidden>
+      <div class="overlay__backdrop" data-menu-close></div>
+      <section class="overlay__panel menu-panel" role="dialog" aria-modal="true" aria-labelledby="menu-title" tabindex="-1">
+        <header class="overlay__header page-container"><div><span class="section-kicker" lang="en" dir="ltr">OUR WORLD DIRECTORY</span><h2 id="menu-title">هەموو بەشەکان</h2></div><button class="icon-button icon-button--large dragon-fire" type="button" data-menu-close aria-label="داخستنی مێنیو"><span class="icon icon--close" aria-hidden="true"></span></button></header>
+        <div class="menu-layout page-container">
+          <section class="menu-group"><h3><span>01</span> سەرەکی</h3><div class="menu-links menu-links--major"><a class="menu-card dragon-fire" href="../index.html"><span aria-hidden="true">⌂</span><strong>سەرەتا</strong><small>دەروازەی سەرەکی</small></a><a class="menu-card dragon-fire" href="anime.html"><span aria-hidden="true">◫</span><strong>هەموو زنجیرەکان</strong><small>کۆکراوەی ئەنیمی</small></a><a class="menu-card dragon-fire" href="../index.html#new-episodes"><span aria-hidden="true">✦</span><strong>نوێترین ئەڵقەکان</strong><small>تازە گەیشتووەکان</small></a><a class="menu-card dragon-fire" href="../index.html#trending"><span aria-hidden="true">↗</span><strong>ترێند</strong><small>باوترینەکان</small></a><button class="menu-card dragon-fire" type="button" data-search-open><span class="icon icon--search" aria-hidden="true"></span><strong>گەڕان</strong><small>بە ناوی ئەنیمی</small></button></div></section>
+          <section class="menu-group"><h3><span>02</span> دۆزینەوە</h3><div class="menu-links"><a class="menu-pill dragon-fire" href="genres.html">ژانەرەکان</a><a class="menu-pill dragon-fire" href="browse.html">ساڵ</a><a class="menu-pill dragon-fire" href="browse.html">تەواوبوو</a><a class="menu-pill dragon-fire" href="browse.html">بەردەوام</a><a class="menu-pill dragon-fire" href="../index.html#featured">هەڵبژاردەکان</a><a class="menu-pill dragon-fire" href="../index.html#recently-added">نوێترین</a></div></section>
+          <section class="menu-group"><h3 lang="en" dir="ltr"><span>03</span> Anime Categories</h3><div class="menu-links"><a class="menu-pill dragon-fire" lang="en" href="genres.html">Action</a><a class="menu-pill dragon-fire" lang="en" href="genres.html">Adventure</a><a class="menu-pill dragon-fire" lang="en" href="genres.html">Fantasy</a><a class="menu-pill dragon-fire" lang="en" href="genres.html">Romance</a><a class="menu-pill dragon-fire" lang="en" href="genres.html">Comedy</a><a class="menu-pill dragon-fire" lang="en" href="genres.html">Drama</a><a class="menu-pill dragon-fire" lang="en" href="genres.html">Thriller</a><a class="menu-pill dragon-fire" lang="en" href="genres.html">Mystery</a></div></section>
+          <section class="menu-group menu-group--community"><h3><span>04</span> کۆمەڵگە</h3><div class="menu-community"><span class="menu-community__telegram" aria-disabled="true"><b aria-hidden="true">↗</b><span><strong>Telegram</strong><small>بەستەرەکە دواتر زیاد دەکرێت</small></span></span><a class="menu-pill dragon-fire" href="about.html">دەربارەی ئێمە</a></div></section>
+        </div>
+      </section>
+    </div>
+
+    <div class="overlay search-overlay" data-search-overlay hidden>
+      <div class="overlay__backdrop" data-search-close></div>
+      <section class="overlay__panel search-panel" role="dialog" aria-modal="true" aria-labelledby="search-title" tabindex="-1">
+        <header class="overlay__header page-container"><div><span class="section-kicker">دۆزینەوەی خێرا</span><h2 id="search-title">گەڕان</h2></div><button class="icon-button icon-button--large dragon-fire" type="button" data-search-close aria-label="داخستنی گەڕان"><span class="icon icon--close" aria-hidden="true"></span></button></header>
+        <div class="search-panel__body page-container"><form class="search-form" data-search-form role="search"><span class="icon icon--search" aria-hidden="true"></span><label class="sr-only" for="global-search">گەڕان بە ناوی ئەنیمی</label><input id="global-search" data-search-input type="search" inputmode="search" autocomplete="off" placeholder="گەڕان بە ناوی ئەنیمی..."><kbd>ESC</kbd></form><p class="search-hint">بە ناوی کوردی یان ئینگلیزی بگەڕێ</p><div class="search-status" data-search-status>ناوی ئەنیمییەک بنووسە بۆ دەستپێکردن</div><div class="anime-grid search-results" data-search-results aria-live="polite"></div></div>
+      </section>
+    </div>
+
+    <div class="transition-layer fullscreen-video-layer" data-transition-layer hidden aria-hidden="true"><video class="cinematic-video fullscreen-video transition-video" data-transition-video src="../assets/videos/transitions/anime-transition.mp4" muted playsinline preload="metadata"></video></div>
+
+    <template id="anime-card-template">
+      <article class="anime-card dragon-fire"><a class="anime-card__link" href="anime.html" data-anime-link><div class="anime-card__poster"><img data-anime-poster alt="" loading="lazy" hidden><div class="anime-card__placeholder" aria-hidden="true"><span data-anime-initials></span><i></i></div><div class="anime-card__badges"><span data-anime-quality></span><span data-anime-featured hidden>FEATURED</span></div><div class="anime-card__overlay"><span class="anime-card__play" aria-hidden="true">▶</span><span>وردەکاری</span></div><span class="anime-card__energy" aria-hidden="true"></span></div><div class="anime-card__body"><h3 data-anime-title></h3><p class="anime-card__english" data-anime-english dir="ltr"></p><div class="anime-card__meta"><span data-anime-year></span><i></i><span data-anime-episodes></span><i></i><span data-anime-status></span></div><div class="anime-card__footer"><span data-anime-genre></span><span class="anime-card__rating">★ <b data-anime-rating></b></span></div></div></a></article>
+    </template>
+
+    <script type="module" src="../js/app.js"></script>
+  </body>
+</html>
